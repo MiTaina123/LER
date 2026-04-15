@@ -17,13 +17,6 @@
 **Motivo de alteração**: Organização de reservas 
 **Impacto técnico ou de negócio**: Médio 
 
-### RF-010: Reservas para Clientes VIP 
-**Descrição**: "O sistema deve permitir que as pessoas podem reservar ate com 1 ano de antecedência".
-**Versão**: 2.0
-**Data**: 2026-02-11
-**Autor Responsavel**: Mirella 
-**Motivo de alteração**: Reservas para Clientes VIP 
-**Impacto técnico ou de negócio**: Médio 
 ## 4. Controle de versão
 
 ## 4.1 Histórico de Versões 

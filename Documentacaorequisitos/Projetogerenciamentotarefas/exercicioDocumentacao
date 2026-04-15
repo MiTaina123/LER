@@ -10,12 +10,12 @@
 
 
 ### RF-010: Reservas para Clientes VIP 
-**Descrição**: "O sistema deve permitir que as pessoas podem reservar ate com 1 ano de antecedência".
-**Versão**: 2.0
-**Data**: 2026-02-11
+**Descrição**: "O sistema deve permitir que as pessoas façam reservas de ultima hora (menos de 1h30 de antecedência), mas com taxa adicional de 10%".
+**Versão**: 3.0
+**Data**: 2026-03-01
 **Autor Responsavel**: Mirella 
-**Motivo de alteração**: Reservas para Clientes VIP 
-**Impacto técnico ou de negócio**: Médio 
+**Motivo de alteração**: Possibilitar aumento de reservas no hotel 
+**Impacto técnico ou de negócio**: Alto
 
 ## 4. Controle de versão
 
@@ -25,6 +25,7 @@ Histórico de versões
 |------|----|-----|-----------|
 |1.0|2026-01-15|Mirella|Versão Inicial|
 |2.0|2026-02-11|Mirella|Reservas VIP|
+|3.0|2026-03-01|Mirella|Aumento de reservas|
 
 ## 5. Conclusão 
 Sistema alterado para melhorar os clientes VIP

@@ -1,0 +1,38 @@
+# Sistema de Gerenciamento de Reservas de Hotel 
+
+## 1. Introdução 
+
+## 2. Visão geral (nada)
+
+## 3. Requisitos Específico 
+
+## 3.1 Requisitos Funcionais 
+
+### RF-010: Reservas com antecedência mínimas: 24 horas e máxima: 6 meses 
+**Descrição**: O sistema deve permitir que as pessoas reservam de quarto com antencedência mínima de 24 horas e máximo de 6 meses
+**Prioridade**: Alta 
+**Versão**: 1.0
+**Data**: 2026-01-15
+**Autor Responsavel**: Mirella 
+**Motivo de alteração**: Organização de reservas 
+**Impacto técnico ou de negócio**: Médio 
+
+### RF-010: Reservas para Clientes VIP 
+**Descrição**: "O sistema deve permitir que as pessoas podem reservar ate com 1 ano de antecedência".
+**Versão**: 2.0
+**Data**: 2026-02-11
+**Autor Responsavel**: Mirella 
+**Motivo de alteração**: Reservas para Clientes VIP 
+**Impacto técnico ou de negócio**: Médio 
+## 4. Controle de versão
+
+## 4.1 Histórico de Versões 
+Histórico de versões  
+|Versão|Data|Autor|Modificação|
+|------|----|-----|-----------|
+|1.0|2026-01-15|Mirella|Versão Inicial|
+|2.0|2026-02-11|Mirella|Reservas VIP|
+
+## 5. Conclusão 
+Sistema alterado para melhorar os clientes VIP
+
